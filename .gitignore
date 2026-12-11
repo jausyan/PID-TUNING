@@ -1,0 +1,6 @@
+.pio/
+__pycache__/
+*.zip
+test.csv
+src/wifi_config.h
+backup/
